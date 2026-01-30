@@ -1,0 +1,32 @@
+# Python
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+
+# Data files
+data/raw/*.csv
+data/processed/*.csv
+*.parquet
+
+# Configuration sensible
+config/*_secrets.yml
+config/*.conf
+.env
+
+# Logs
+logs/*.log
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
